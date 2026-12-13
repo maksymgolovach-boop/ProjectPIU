@@ -146,7 +146,7 @@ For questions or feedback about the project, please visit the [GitHub repository
 
 1. **Modify button for activities in schedule**
 2. **Add unit testing**
-3. **Settings for another languages**
+3. **Settings for other languages**
 
 ---
 
